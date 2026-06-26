@@ -1,0 +1,6 @@
+/.env
+/vendor/
+/storage/logs/*.log
+/.vscode/
+.DS_Store
+REVIEW.md
